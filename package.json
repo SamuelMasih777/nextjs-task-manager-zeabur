@@ -1,7 +1,13 @@
 {
   "name": "nextjs-task-manager",
+<<<<<<< HEAD
   "version": "1.0.0",
   "private": true,
+=======
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+>>>>>>> b29ae4e (Initial commit from Madeline Vibe Coding Platform)
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,6 +15,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+<<<<<<< HEAD
     "next": "15.1.6",
     "react": "19.0.0",
     "react-dom": "19.0.0"
@@ -24,5 +31,21 @@
     "postcss": "^8.4.38",
     "tailwindcss": "^3.4.3",
     "typescript": "^5.5.4"
+=======
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.20",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.5",
+    "postcss": "8.4.40",
+    "tailwindcss": "3.4.7",
+    "typescript": "5.5.4"
+>>>>>>> b29ae4e (Initial commit from Madeline Vibe Coding Platform)
   }
 }

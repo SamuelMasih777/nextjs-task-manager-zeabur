@@ -6,6 +6,7 @@
   color-scheme: dark;
 }
 
+<<<<<<< HEAD
 html,
 body {
   height: 100%;
@@ -42,5 +43,47 @@ body {
 
   .badge {
     @apply inline-flex items-center rounded-md border border-white/10 bg-white/5 px-2 py-1 text-xs font-medium text-slate-200;
+=======
+/* Subtle default scrollbar for dark UI */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) rgba(15, 23, 42, 0.2);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.25);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+  border: 2px solid rgba(15, 23, 42, 0.25);
+}
+
+/* Reusable component styles */
+@layer components {
+  .card {
+    @apply rounded-xl border border-border bg-surface-2/80 shadow-soft backdrop-blur;
+  }
+  .input {
+    @apply w-full rounded-lg border border-border bg-surface-3 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none ring-0 focus:border-slate-500/50 focus:outline-none;
+  }
+  .select {
+    @apply w-full rounded-lg border border-border bg-surface-3 px-3 py-2 text-sm text-slate-100 outline-none focus:border-slate-500/50;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg border border-border bg-surface-3 px-3 py-2 text-sm font-medium text-slate-100 hover:bg-slate-800/70 active:translate-y-px;
+  }
+  .btn-primary {
+    @apply border-transparent bg-indigo-600 hover:bg-indigo-500;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-md border border-border bg-surface-3 px-2 py-0.5 text-xs text-slate-200;
+>>>>>>> b29ae4e (Initial commit from Madeline Vibe Coding Platform)
   }
 }
